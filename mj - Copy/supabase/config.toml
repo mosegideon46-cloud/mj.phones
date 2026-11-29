@@ -1,0 +1,10 @@
+project_id = "jbynyzuxqbyohlkglyos"
+
+[functions.submit-order]
+verify_jwt = false
+
+[functions.submit-service-request]
+verify_jwt = false
+
+[functions.track-request]
+verify_jwt = false
